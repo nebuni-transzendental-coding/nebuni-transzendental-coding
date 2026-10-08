@@ -1,0 +1,32 @@
+# Transcendental Coding — three tests of one claim
+
+Three small research artifacts, one question:
+
+> Can a philosophical premise do work in code — force a mechanism an engineer would never
+> have built for reasons of their own — or does it only put a name on a mechanism
+> afterwards?
+
+This started from a louder claim: that philosophy can become code. The three repositories
+are attempts to test that claim with tests that are allowed to say no. What survived is
+smaller, and each repository states it near the top, in one line.
+
+| | Where the premise sits | What came out |
+|---|---|---|
+| [**PhiloScript**](https://github.com/nebuni-transzendental-coding/PhiloScript) | in a grammar — what can be written | A philosophical counter-thesis can be made unwritable. The mechanisms that do it are familiar ones: a dependency graph with declared inputs, a fixed three-way branch. |
+| [**ANANKE**](https://github.com/nebuni-transzendental-coding/ANANKE) | in a substrate — what can be carried out | A virtual machine on which no single context can make a value. The mechanism is co-signature, and the repository says so. |
+| [**KARENZ**](https://github.com/nebuni-transzendental-coding/KARENZ) | in a substrate — what becomes readable | A mechanism none of the obvious comparisons predicts: work spent on a value raises its price instead of lowering it. It holds only in a closed, single-program world. |
+
+The criterion all three are measured by — three filters, F1 to F3 — is written down in
+[KARENZ/FILTERS.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/FILTERS.md).
+
+**The lesson that recurs in all three:** a test suite backs what it checks, and no more.
+Each repository records moments when its suite was green and something it stood for was
+not true — ANANKE's central claim, refuted twice through its configuration; a hole in
+PhiloScript's language under a full suite; a checker in KARENZ that could see one of its
+invariants out of five. The corrections are struck through and dated, not deleted.
+
+Every repository runs without dependencies, states its test command and date in its first
+lines, and lists what it does **not** claim. They were built with AI assistance; each one
+says how, under *How this was made*. Refutations are welcome as issues.
+
+— Jonas Landeck
