@@ -1,5 +1,10 @@
 # Transcendental Coding — three tests of one claim
 
+**Type:** three research artifacts · no applications
+**Status:** 3/3 repositories with a green test run, each stating its command and date
+**Runs:** every repository runs without dependencies — Node.js or Python, nothing to install
+**Not included:** a usable language, a product, the claim that philosophy "becomes code"
+
 Three small research artifacts, one question:
 
 > Can a philosophical premise do work in code — force a mechanism an engineer would never
@@ -29,4 +34,4 @@ Every repository runs without dependencies, states its test command and date in 
 lines, and lists what it does **not** claim. They were built with AI assistance; each one
 says how, under *How this was made*. Refutations are welcome as issues.
 
-— Jonas Landeck
+— Jonas Landeck · texts under the MIT License, see [LICENSE](LICENSE)
