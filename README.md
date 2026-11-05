@@ -3,7 +3,7 @@
 **Type:** three research artifacts · no applications
 **Status:** 3/3 repositories with a green test run, each stating its command and date
 **Runs:** every repository runs without dependencies — Node.js or Python, nothing to install
-**Not included:** a usable language, a product, the claim that philosophy "becomes code"
+**Not included:** a usable language, a product, philosophy that runs by itself — what is shown is narrower, see below
 
 Three small research artifacts, one question:
 
@@ -12,8 +12,23 @@ Three small research artifacts, one question:
 > afterwards?
 
 This started from a louder claim: that philosophy can become code. The three repositories
-are attempts to test that claim with tests that are allowed to say no. What survived is
-smaller, and each repository states it near the top, in one line.
+test it with tests that are allowed to say no, and the answer depends on what *become*
+means:
+
+- **Philosophy can bind code.** A counter-thesis can be made impossible to write
+  (PhiloScript's `flux`: a value that simply *is* has no production in the grammar) or
+  impossible to carry out (ANANKE: no single context can make a value). Shown, with suites
+  that go red when the binding breaks, and CI.
+- **Philosophy can invent code — once, so far.** A mechanism nobody would have built
+  without the premise, and that none of the obvious comparisons predicts: in KARENZ, work
+  spent on a value raises its price instead of lowering it. It holds only in a closed,
+  single-program world.
+- **Philosophy can name code.** Always possible, and worth nothing — that is the failure
+  all three are built against.
+
+So the binding holds in all three, within the limits each one states (KARENZ binds too:
+its substrate refuses to let work on a value make it readable); the invention, in one.
+Each repository states its own result near the top, in one line.
 
 | | Where the premise sits | What came out |
 |---|---|---|
