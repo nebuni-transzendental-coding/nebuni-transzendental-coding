@@ -25,10 +25,14 @@ The criterion all three are measured by — three filters, F1 to F3 — is writt
 [KARENZ/FILTERS.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/FILTERS.md).
 
 **The lesson that recurs in all three:** a test suite backs what it checks, and no more.
+It is an old lesson — Dijkstra wrote it down in 1970, and mutation testing has turned it
+into a technique since 1978 — and it was relearned here, three times, the hard way.
 Each repository records moments when its suite was green and something it stood for was
 not true — ANANKE's central claim, refuted twice through its configuration; a hole in
-PhiloScript's language under a full suite; a checker in KARENZ that could see one of its
-invariants out of five. The corrections are struck through and dated, not deleted.
+PhiloScript's language under a full suite, and a sub-language that rejects the two-armed
+*form* of a dichotomy but accepts the dichotomy written in three arms; a checker in KARENZ
+that could see one of its invariants out of five. The corrections are struck through and
+dated, not deleted.
 
 Every repository runs without dependencies, states its test command and date in its first
 lines, and lists what it does **not** claim. They were built with AI assistance; each one
