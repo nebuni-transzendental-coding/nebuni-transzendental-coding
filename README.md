@@ -3,6 +3,7 @@
 **Type:** three research artifacts · no applications
 **Status:** 3/3 repositories with a green test run, each stating its command and date
 **Runs:** every repository runs without dependencies — Node.js or Python, nothing to install
+**Try it:** [the lab](https://nebuni-transzendental-coding.github.io/lab/) runs KARENZ and ANANKE in the browser — the published code, unchanged — so the claims can be attacked without installing anything
 **Not included:** a usable language, a product, philosophy that runs by itself — what is shown is narrower, see below
 
 Three small research artifacts, one question:
