@@ -24,6 +24,17 @@ means:
   spent on a value raises its price instead of lowering it. It holds only where every
   step is attributed to its program; without attribution it becomes a cooldown
   proportional to cost, which an engineer would have built anyway.
+  What that looks like, from `python3 karenz.py demo`:
+
+  ```
+  D1  naiv.krz                     42
+  D2  optimiert.krz                unreif (reife 0 / karenz 3)
+  D3  mehr_muehe.krz               unreif (reife 0 / karenz 104)
+  ```
+
+  The same computation; D2 only drops three lines of dead code and can no longer read its
+  own result. D3 spends a hundred more steps on the value and pushes it further away
+  (*unreif*: not yet ripe).
 - **Philosophy can name code.** Always possible, and worth nothing — that is the failure
   all three are built against.
 
