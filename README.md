@@ -21,8 +21,9 @@ means:
   that go red when the binding breaks, and CI.
 - **Philosophy can invent code — once, so far.** A mechanism nobody would have built
   without the premise, and that none of the obvious comparisons predicts: in KARENZ, work
-  spent on a value raises its price instead of lowering it. It holds only in a closed,
-  single-program world.
+  spent on a value raises its price instead of lowering it. It holds only where every
+  step is attributed to its program; without attribution it becomes a cooldown
+  proportional to cost, which an engineer would have built anyway.
 - **Philosophy can name code.** Always possible, and worth nothing — that is the failure
   all three are built against.
 
@@ -34,7 +35,7 @@ Each repository states its own result near the top, in one line.
 |---|---|---|
 | [**PhiloScript**](https://github.com/nebuni-transzendental-coding/PhiloScript) | in a grammar — what can be written | A philosophical counter-thesis can be made unwritable. The mechanisms that do it are familiar ones: a dependency graph with declared inputs, a fixed three-way branch. |
 | [**ANANKE**](https://github.com/nebuni-transzendental-coding/ANANKE) | in a substrate — what can be carried out | A virtual machine on which no single context can make a value. The mechanism is co-signature, and the repository says so. |
-| [**KARENZ**](https://github.com/nebuni-transzendental-coding/KARENZ) | in a substrate — what becomes readable | A mechanism none of the obvious comparisons predicts: work spent on a value raises its price instead of lowering it. It holds only in a closed, single-program world. |
+| [**KARENZ**](https://github.com/nebuni-transzendental-coding/KARENZ) | in a substrate — what becomes readable | A mechanism none of the obvious comparisons predicts: work spent on a value raises its price instead of lowering it. It holds only where every step is attributed to its program; without attribution it is a cost-proportional cooldown. |
 
 The criterion all three are measured by — three filters, F1 to F3 — is written down in
 [KARENZ/FILTERS.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/FILTERS.md).
@@ -52,5 +53,11 @@ dated, not deleted.
 Every repository runs without dependencies, states its test command and date in its first
 lines, and lists what it does **not** claim. They were built with AI assistance; each one
 says how, under *How this was made*. Refutations are welcome as issues.
+
+As of 2026-12-02, every review on record is a model's: the cross-reviews behind KARENZ
+were written by two models, and the first outside critique came from a third. It changed
+one thing — a fourth filter, *open world*, drafted afterwards and applied to KARENZ alone
+([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md)).
+A human trying to break these claims is what is missing.
 
 — Jonas Landeck · texts under the MIT License, see [LICENSE](LICENSE)
