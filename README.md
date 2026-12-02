@@ -56,8 +56,12 @@ says how, under *How this was made*. Refutations are welcome as issues.
 
 As of 2026-12-02, every review on record is a model's: the cross-reviews behind KARENZ
 were written by two models, and the first outside critique came from a third. It changed
-one thing — a fourth filter, *open world*, drafted afterwards and applied to KARENZ alone
-([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md)).
+one thing — a fourth filter, *open world*, drafted afterwards. KARENZ, which it was
+written against, holds only under attribution
+([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md));
+ANANKE, which it was not, passes unchanged — and there the Other turns out to be whoever
+connected the name first
+([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/ANANKE/blob/master/OPEN_WORLD.md)).
 A human trying to break these claims is what is missing.
 
 — Jonas Landeck · texts under the MIT License, see [LICENSE](LICENSE)
