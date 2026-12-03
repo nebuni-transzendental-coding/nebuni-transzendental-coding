@@ -51,6 +51,8 @@ Each repository states its own result near the top, in one line.
 
 The criterion all three are measured by — three filters, F1 to F3 — is written down in
 [KARENZ/FILTERS.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/FILTERS.md).
+A fourth, F4 (*open world*), was drafted later and is a draft still; it is stated in
+[KARENZ/OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md).
 
 **The lesson that recurs in all three:** a test suite backs what it checks, and no more.
 It is an old lesson — Dijkstra wrote it down in 1970, and mutation testing has turned it
@@ -66,14 +68,22 @@ Every repository runs without dependencies, states its test command and date in 
 lines, and lists what it does **not** claim. They were built with AI assistance; each one
 says how, under *How this was made*. Refutations are welcome as issues.
 
-As of 2026-12-02, every review on record is a model's: the cross-reviews behind KARENZ
-were written by two models, and the first outside critique came from a third. It changed
-one thing — a fourth filter, *open world*, drafted afterwards. KARENZ, which it was
-written against, holds only under attribution
-([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md));
-ANANKE, which it was not, passes unchanged — and there the Other turns out to be whoever
-connected the name first
-([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/ANANKE/blob/master/OPEN_WORLD.md)).
-A human trying to break these claims is what is missing.
+As of 2026-12-03, every review on record is a model's: two models wrote the cross-reviews
+behind KARENZ, and outside critiques came from two more.
+
+- The first led to the fourth filter. KARENZ, which it was written against, holds only
+  under attribution
+  ([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/KARENZ/blob/master/OPEN_WORLD.md));
+  ANANKE, which it was not, passes unchanged — and there the Other turns out to be whoever
+  connected the name first
+  ([OPEN_WORLD.md](https://github.com/nebuni-transzendental-coding/ANANKE/blob/master/OPEN_WORLD.md)).
+- The second audited the lab and the released code. It found a way around the lab's
+  instruction limit, a parser that took a negative count, an assembler that ignored extra
+  words, and an attestation that can arrive before its offer exists. Each was reproduced
+  before it was fixed or documented, in KARENZ v0.2.2 and ANANKE v0.0.3.
+
+A human trying to break these claims is what is missing. The
+[lab](https://nebuni-transzendental-coding.github.io/lab/) is there so that it takes a
+minute, not an install.
 
 — Jonas Landeck · texts under the MIT License, see [LICENSE](LICENSE)
