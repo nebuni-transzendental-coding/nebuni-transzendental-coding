@@ -86,4 +86,4 @@ A human trying to break these claims is what is missing. The
 [lab](https://nebuni-transzendental-coding.github.io/lab/) is there so that it takes a
 minute, not an install.
 
-— Jonas Landeck · texts under the MIT License, see [LICENSE](LICENSE)
+— J. Landeck · texts under the MIT License, see [LICENSE](LICENSE)
